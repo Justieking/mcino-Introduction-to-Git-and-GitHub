@@ -1,0 +1,6 @@
+* bug-fix-revert                df6d5e1 [origin/bug-fix-revert] Revert "Fix typo in simple-interest.sh"
+  bug-fix-typo                  ac02176 Fix typo in simple-interest.sh
+  main                          ac02176 [origin/main] Fix typo in simple-interest.sh
+  remotes/origin/HEAD           -> origin/main
+  remotes/origin/bug-fix-revert df6d5e1 Revert "Fix typo in simple-interest.sh"
+  remotes/origin/main           ac02176 Fix typo in simple-interest.sh
